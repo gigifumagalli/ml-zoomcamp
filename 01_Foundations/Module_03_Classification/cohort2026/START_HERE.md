@@ -74,4 +74,4 @@ cohort2026/
 
 - [Home](../../../00_Reference_Materials/Home.md) · [Resource Map](../../../00_Reference_Materials/Resource_Map_Cohort2026.md)
 - [Playbook](../../../00_Reference_Materials/ML_Strategist_Playbook.md): *First look at a new dataset*, *Choosing the split*, *Classification EDA*, `LogisticRegression`
-- Used by: [Midterm: hospital readmission](../../../00_Reference_Materials/projects/Midterm_Readmission.md)
+- Used by: [Midterm: hospital readmission](../../../00_Reference_Materials/projects/midterm_readmission/Midterm_Readmission.md)

@@ -77,5 +77,5 @@ cohort2026/
 
 - [Home](../../../00_Reference_Materials/Home.md) · [Resource Map](../../../00_Reference_Materials/Resource_Map_Cohort2026.md)
 - [Playbook](../../../00_Reference_Materials/ML_Strategist_Playbook.md): `DecisionTreeRegressor`, `RandomForestRegressor` (XGBoost card still to write)
-- Used by: [Midterm: hospital readmission](../../../00_Reference_Materials/projects/Midterm_Readmission.md)
-- Used by: [Capstone 1: turbofan RUL](../../../00_Reference_Materials/projects/Capstone1_CMAPSS.md)
+- Used by: [Midterm: hospital readmission](../../../00_Reference_Materials/projects/midterm_readmission/Midterm_Readmission.md)
+- Used by: [Capstone 1: turbofan RUL](../../../00_Reference_Materials/projects/capstone1_fallback_cmapss/Capstone1_CMAPSS.md)
